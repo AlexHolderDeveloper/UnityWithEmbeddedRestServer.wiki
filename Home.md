@@ -1,0 +1,1 @@
+This wiki helps explain various parts about the project, providing deeper dives into the functionality and explaining more of the project itself.
